@@ -1,0 +1,24 @@
+{
+  "name": "myApp",
+  "version": "1.0.0",
+  "dependencies": {
+    "@cap-js/postgres": "^2",
+    "@sap/cds": "^9"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2.4",
+    "@sap/cds-dk": "^9"
+  },
+  "scripts": {
+    "start": "cds-serve"
+  },
+  "private": true,
+  "cds": {
+    "requires": {
+      "messaging": {
+        "kind": "enterprise-messaging"
+      },
+      "html5-repo": true
+    }
+  }
+}
